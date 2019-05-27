@@ -2,6 +2,6 @@
 * **User Guide**
   * [[FAQ]]
   * [[Installation Guide]]
-  * [[Troubleshooting problems]]
+  * [[Troubleshooting]]
   * [[Features]]
   * [[Plugin Configuration]]
