@@ -7,13 +7,10 @@ Please make sure you check the official RuneLite [Troubleshooting](https://githu
 ## Client not launching
 
 ### Step 1: Install JDK
-* Make sure you have the latest version of the Java Development Kit from [here](https://www.oracle.com/technetwork/java/javase/downloads/index.html).  
-
-![JDK Home](https://i.imgur.com/X7pnDox.png)  
-
+* Make sure you have the latest version of the Java Development Kit from [here](https://github.com/frekele/oracle-java/releases/latest).  
 * Download the executable version for your operating system (most likely one named something similar to windows-x64.exe).  
 
-![JDK Download](https://i.imgur.com/TtGtofC.png)  
+![JDK Home](https://i.imgur.com/kz6TIoy.png)  
 
 * Restart your PC and try to open ChunkLite, if this doesn't work continue to [step 2](#step-2-uninstall-other-versions-of-java).
 
