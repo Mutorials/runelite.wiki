@@ -1,0 +1,1 @@
+start javaw -ea -jar ChunkLite.jar
