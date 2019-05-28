@@ -1,6 +1,6 @@
 # Region Locker Configuration
-![Configuration](https://i.imgur.com/lOBgWkv.png)
-*Caution!* Pressing the "Reset" button will reset your chunk progress!
+![Configuration](https://i.imgur.com/lOBgWkv.png)  
+**Caution!** Pressing the "Reset" button will reset your chunk progress!
 
 ## Settings
 # 1. Render locked regions
