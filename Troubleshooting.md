@@ -31,7 +31,7 @@ Please make sure you check the official RuneLite [Troubleshooting](https://githu
 
 
 ### Step 3: Use a batch file
-* Download the [start.bat](files/start.bat) (right-click -> Save as...) file and place it in the same folder as ChunkLite.jar.  
+* Download the [start.bat](https://cdn.discordapp.com/attachments/549295005949362196/583065494081372200/start.bat) (right-click -> Save as...) file and place it in the same folder as ChunkLite.jar.  
 
 ![start.bat](https://i.imgur.com/qzqkwDc.png)
 
