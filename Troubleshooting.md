@@ -30,5 +30,15 @@ Please make sure you check the official RuneLite [Troubleshooting](https://githu
 
 
 ### Step 3: Use a batch file
-* 
+* Download the [start.bat](files/start.bat) file and place it in the same folder as ChunkLite.jar.  
+
+![start.bat](https://i.imgur.com/qzqkwDc.png)
+
+* Or copy the text below, save as a .bat file and place it in the same folder as ChunkLite.jar.
+
+```
+start javaw -ea -jar ChunkLite.jar
+```
+
+* Run start.bat to start ChunkLite. If this doesn't work, refer to the [RuneLite Wiki](https://github.com/runelite/runelite/wiki/Troubleshooting-problems-with-the-client#client-not-launching).
 
