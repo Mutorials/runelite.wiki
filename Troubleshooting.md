@@ -2,6 +2,7 @@ Please make sure you check the official RuneLite [Troubleshooting](https://githu
 
 # Table of contents
 * [Client not launching](#client-not-launching)
+* [Gray chunks not working](#gray-chunks-not-working)
 
 ## Client not launching
 
@@ -41,4 +42,18 @@ start javaw -ea -jar ChunkLite.jar
 ```
 
 * Run start.bat to start ChunkLite. If this doesn't work, refer to the [RuneLite Wiki](https://github.com/runelite/runelite/wiki/Troubleshooting-problems-with-the-client#client-not-launching).
+
+
+## Gray chunks not working
+* Make sure the GPU plugin is turned on, if it doesn't turn on or crashes your game please check the [RuneLite Wiki](#https://github.com/runelite/runelite/wiki/GPU-FAQ) for GPU related issues.  
+
+![GPU Plugin](https://i.imgur.com/mq6IRqT.png)
+
+* Make sure the Region Locker plugin is turned on and the "Render locked regions" option is checked.
+
+![Region locker plugin](https://i.imgur.com/z0Uwkqj.png)  
+
+![Render locked regions](https://i.imgur.com/2EppGgX.png)  
+
+* If this doesn't resolve your issue it might be the "restart bug", a known issue of the plugin. In some cases locked regions are not rendered gray because of some interaction with the GPU. The only way to fix this is to move your character and restart the client.
 
