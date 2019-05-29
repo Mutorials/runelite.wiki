@@ -11,5 +11,5 @@ Credit to Mantolwen for the [original guide](https://drive.google.com/file/d/1BB
 ## Linux/Mac/Other users
 * Download  [`ChunkLite.jar`](https://github.com/Mutorials/runelite/releases/download/chunklite-setup-1.6.3/ChunkLite.jar).
 * ChunkLite.jar can be placed anywhere on your PC.
-* Make sure ChunkLite.jar is opened with Java (refer to the [[Troubleshooting]] page if this is not the case ).
+* Make sure ChunkLite.jar is opened with Java (refer to the [[Troubleshooting]] page if this is not the case).
 * After a short time, RuneLite will start as usual with the Region Locker plugin enabled.
