@@ -2,7 +2,8 @@ Credit to Mantolwen for the [original guide](https://drive.google.com/file/d/1BB
 ## Windows users
 * Download [`ChunkLiteSetup.exe`](https://github.com/Mutorials/runelite/releases/download/chunklite-setup-1.6.3/ChunkLiteSetup.exe).
 * If you are greeted by warning similar to the one below, don't worry.
-* This is because Windows protects you from any unrecognized software that runs on your PC. To continue press "More info..." and then "Run anyway".
+* This is because Windows protects you from any unrecognized software that runs on your PC. To continue press "More info..." and then "Run anyway". ([Virus Total Scan](https://www.virustotal.com/#/file/d76a96b78d8c1b2ade7f5bc09ea5857029f76b150f5a8ce3ff23c871cd1e0c3f/detection) for the paranoid)  
+
 ![Warning](https://i.imgur.com/6xtPyqM.png)
 ![Run](https://i.imgur.com/iPUJPI6.png)
 * Afterwards just follow the installation instructions and shortcuts to ChunkLite should be placed on your PC.
