@@ -52,5 +52,5 @@ start javaw -ea -jar ChunkLite.jar
 
 ![Render locked regions](https://i.imgur.com/2EppGgX.png)  
 
-* If this doesn't resolve your issue it might be the "restart bug", a known issue with the plugin. In some cases locked regions are not rendered gray because of some interaction with the GPU. The only way to fix this is to move your character and restart the client.
+* If this doesn't resolve your issue it might be the "restart bug", a known issue with the plugin. In some cases locked regions are not rendered gray because of some interaction with the GPU. The only way to fix this is to restart the client. You might need to restart a few times before it starts working, moving your character around a bit and restarting your PC might help the success rate.
 
