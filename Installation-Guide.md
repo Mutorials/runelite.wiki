@@ -2,7 +2,7 @@ Credit to Mantolwen for the [original guide](https://drive.google.com/file/d/1BB
 ## Windows users
 * Download [`ChunkLiteSetup.exe`](https://github.com/Mutorials/runelite/releases/download/chunklite-setup-1.6.3/ChunkLiteSetup.exe).
 * If you are greeted by warning similar to the one below, don't worry.
-* This is because Windows protects you from any unrecognized software that runs on your PC. To continue press "More info..." and then "Run anyway". (https://www.virustotal.com/#/file/dd70e0ed1e315b4d17b81a1fbdda5382ec696cd996e38cf87685d859d3cb063f/detection) for the paranoid)  
+* This is because Windows protects you from any unrecognized software that runs on your PC. To continue press "More info..." and then "Run anyway". ([VirusTotal Scan](https://www.virustotal.com/#/file/dd70e0ed1e315b4d17b81a1fbdda5382ec696cd996e38cf87685d859d3cb063f/detection) for the paranoid)  
 
 ![Warning](https://i.imgur.com/6xtPyqM.png)
 ![Run](https://i.imgur.com/iPUJPI6.png)
