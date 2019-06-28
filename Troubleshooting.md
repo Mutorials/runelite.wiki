@@ -42,7 +42,7 @@ start javaw -ea -jar ChunkLite.jar
 
 
 ## Gray chunks not working
-* Make sure the GPU plugin is turned on, if it doesn't turn on or crashes your game please check the [RuneLite Wiki](#https://github.com/runelite/runelite/wiki/GPU-FAQ) for GPU related issues.  
+* Make sure the GPU plugin is turned on, if it doesn't turn on or crashes your game please check the [RuneLite Wiki](https://github.com/runelite/runelite/wiki/GPU-FAQ) for GPU related issues.  
 
 ![GPU Plugin](https://i.imgur.com/mq6IRqT.png)
 
